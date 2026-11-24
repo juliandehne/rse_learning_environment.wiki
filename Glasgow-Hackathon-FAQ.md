@@ -51,6 +51,10 @@ the group folders should contain a txt file with the group members. Alternativel
 - either in the Zoom all-chat
 - ... or here in Github in the [discussions tab](https://github.com/juliandehne/rse_learning_environment/discussions)
 
+## How do I get push access to the repository?
+
+write an email to fabian.lochner@gi.de
+
 ## Where is the dinner?
 
 - TODO

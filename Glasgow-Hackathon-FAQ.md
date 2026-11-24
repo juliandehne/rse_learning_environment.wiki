@@ -6,6 +6,11 @@ New to git or pull requests? See the [[Git tutorial for the hackathon workflow|G
 
 https://personalhel.github.io/RSE-hackathon/agenda.html
 
+## How can I join the Online meeting?
+
+Register here: https://uni-bonn.zoom-x.de/meeting/register/XrfyBhd4SVaFdYomJXwidg
+You'll receive a link to the meeting via e-mail
+
 ## What should a good artefact pitch contain?
 
 - named leader

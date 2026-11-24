@@ -1,5 +1,7 @@
 # FAQ
 
+New to git or pull requests? See the [[Git tutorial for the hackathon workflow|Glasgow-Hackathon-Git-Tutorial]].
+
 ## Where is the agenda?
 
 https://personalhel.github.io/RSE-hackathon/agenda.html
@@ -12,7 +14,7 @@ https://personalhel.github.io/RSE-hackathon/agenda.html
 
 ## How to submit an artefact pitch?
 
-- create a github issue here in addition to adding it to this miroboard
+- create a github issue here in addition to adding it to this miroboard ([how-to](Glasgow-Hackathon-Git-Tutorial#1-pitch-an-idea-as-an-issue))
 
 ## When does the group work start?
 
@@ -32,6 +34,7 @@ Breakout room in Zoom
 
 - In this repository create a subfolder under modules with your projectname 
 - ... alternatively create a gitsubmodule that points to a subfolder if you prefer to work in your own repository
+- either way, use a pull request: see the [[Git tutorial|Glasgow-Hackathon-Git-Tutorial]]
 
 ## Where do online discussions take place?
 

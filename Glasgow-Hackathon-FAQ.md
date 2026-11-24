@@ -19,7 +19,8 @@ You'll receive a link to the meeting via e-mail
 
 ## How to submit an artefact pitch?
 
-- create a github issue here in addition to adding it to this [Miroboard](https://miro.com/app/board/uXjVEMVTr9M=/?share_link_id=383590636461) ([how-to](Glasgow-Hackathon-Git-Tutorial#1-pitch-an-idea-as-an-issue))
+- create a github issue here in addition to adding it to this [Miroboard](https://miro.com/app/board/uXjVEMVTr9M=/?share_link_id=383590636461) 
+- ([how-to](Glasgow-Hackathon-Git-Tutorial#1-pitch-an-idea-as-an-issue))
 
 ## When does the group work start?
 

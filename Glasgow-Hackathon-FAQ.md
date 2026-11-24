@@ -1,0 +1,50 @@
+# FAQ
+
+## Where is the agenda?
+
+https://personalhel.github.io/RSE-hackathon/agenda.html
+
+## What should a good artefact pitch contain?
+
+- named leader
+- one sentences
+- the shape of the outcome (requirements document, UML-model, software-artefact...)
+
+## How to submit an artefact pitch?
+
+- create a github issue here in addition to adding it to this miroboard
+
+## When does the group work start?
+
+Thursday on the third session. 
+
+## Where do I find the groups?
+
+### in-person
+
+ask Fabian/Helene or Julian
+
+### online
+
+Breakout room in Zoom
+
+## Where do the groups commit should go?
+
+- In this repository create a subfolder under modules with your projectname 
+- ... alternatively create a gitsubmodule that points to a subfolder if you prefer to work in your own repository
+
+## Where do online discussions take place?
+
+- either in the Zoom all-chat
+- ... or here in Github in the [discussions tab](https://github.com/juliandehne/rse_learning_environment/discussions)
+
+## Where is the dinner?
+
+- TODO
+
+
+
+
+
+
+

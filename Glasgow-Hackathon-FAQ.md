@@ -19,8 +19,7 @@ You'll receive a link to the meeting via e-mail
 
 ## How to submit an artefact pitch?
 
-- create a github issue here in addition to adding it to this [Miroboard](https://miro.com/app/board/uXjVEMVTr9M=/?share_link_id=383590636461) 
-- ([how-to](Glasgow-Hackathon-Git-Tutorial#1-pitch-an-idea-as-an-issue))
+- create a github issue here in addition to adding it to this [Miroboard](https://miro.com/app/board/uXjVEMVTr9M=/?share_link_id=383590636461) ([how-to](Glasgow-Hackathon-Git-Tutorial#1-pitch-an-idea-as-an-issue))
 
 ## When does the group work start?
 
@@ -35,6 +34,10 @@ ask Fabian/Helene or Julian
 ### online
 
 Breakout room in Zoom
+
+## on-github
+
+the group folders should contain a txt file with the group members. Alternatively, you can check the git history for that folder 
 
 ## Where do the groups commit should go?
 

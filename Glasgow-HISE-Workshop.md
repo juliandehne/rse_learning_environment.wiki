@@ -1,5 +1,6 @@
 # High Intensity Software Engineering Workshop
 
+Feel free to work individually, in **pairs**, or in **groups**.
 
 ## Wanna Build A Client?
 
@@ -45,6 +46,7 @@ Once the workshop is over, you can **delete** your app to make sure you don't in
 
 * Robert's [original implementation of Extreme Startup](https://github.com/rchatley/extreme_startup)
 * Sample [starter-clients](https://github.com/sopra-steria-norge/extreme_startup_servers) in different languages (alas, still no Matlab!)
+* [Regex101](https://regex101.com/) ([Now you have two problems.](https://softwareengineering.stackexchange.com/questions/223634/what-is-meant-by-now-you-have-two-problems))
 
 
 

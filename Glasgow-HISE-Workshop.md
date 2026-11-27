@@ -34,6 +34,67 @@ Your app should now be running. To update it, change the Python code as required
   * The log will display the requests you are receiving
   * The **game** is to quickly work out how to respond (correctly) to the requests and **redeploy** you app
 
+<details>
+
+<summary>Sample FastAPI implementation</summary>
+
+```python
+from fastapi import FastAPI, Request
+from fastapi.responses import PlainTextResponse
+
+app = FastAPI()
+
+def parseRequest(q: str | None) -> str:
+    if q == "what is your name":
+        return "Your Name"
+    return "Hello, World!"
+
+@app.get("/")
+@app.post("/")
+def index(request: Request):
+    q = request.query_params.get("q")
+    return PlainTextResponse(parseRequest(q))
+```
+</details>
+
+<details>
+
+<summary>Sample Flask implementation</summary>
+
+```python
+from flask import Flask, request
+
+app = Flask(__name__)
+
+def parseRequest(q: str | None) -> str:
+    if q == "what is your name":
+        return "Your Name"
+    return "Hello, World!"
+
+@app.route("/", methods=["GET", "POST"])
+def index():
+    q = request.args.get("q")
+    return parseRequest(q)
+```
+</details>
+
+<details>
+
+<summary>Sample Streamlit implementation</summary>
+
+```python
+import streamlit as st
+
+def parseRequest(q: str | None) -> str:
+    if q == "what is your name":
+        return "Your Name"
+    return "Hello, World!"
+
+q = st.query_params.get("q")
+st.text(parseRequest(q))
+```
+</details>
+
 Stick you hand up if you need help with anything. Feel empowered to help each other if you can!
 
 ## Free? In this economy?!?

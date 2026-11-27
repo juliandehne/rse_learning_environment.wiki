@@ -30,5 +30,5 @@ The team began by brainstorming some requirements for the "minimum handover docu
 |    |  Minimum handover document |  Would be nice  |
 |----|----------------------------|-----------------|
 | **Things we think an<br/>LLM can be trusted with:** | Environment:<br/>C4 diagram<br/> | Time stamps<br/>Blame<br/><br/>Live chat window?<br/>Automating the improvement of bad commit messages? |
-| **Things we DON'T think<br/>an LLM can currently be<br/>trusted with:** | Identifying violation of conventions<br/>Idenitfying scope and purpose | Diary<br/>Goals<br/> |
+| **Things we DON'T think<br/>an LLM can currently be<br/>trusted with:** | Identifying violation of conventions<br/>Idenitfying scope and purpose<br/>A paper that was produced?<br/> | Diary<br/>Goals<br/> |
 

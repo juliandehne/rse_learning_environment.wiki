@@ -34,6 +34,12 @@ Your app should now be running. To update it, change the Python code as required
   * The log will display the requests you are receiving
   * The **game** is to quickly work out how to respond (correctly) to the requests and **redeploy** you app
 
+## What about second game?
+
+<img align="right" height="110" width="250" src="https://i.imgflip.com/b6u31q.jpg" alt="Hobbits discussing second breakfast">
+
+1. If you fancy trying Robert's original version, add your client here: [https://og-extreme-startup.fly.dev/](https://og-extreme-startup.fly.dev/)
+1. And repeat the joining steps from above ☝️ 
 <details>
 
 <summary>Sample FastAPI implementation</summary>
